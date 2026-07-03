@@ -1,0 +1,8 @@
+venv/
+data/raw/
+data/text/
+data/chromadb/
+__pycache__/
+*.pyc
+.env
+*.env
